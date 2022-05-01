@@ -17,7 +17,7 @@ If you know any further registers please submit them to be added!
 | `11009` |Grid-Voltage?|||||
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
-| `11014` |Grid-Frequency?|int16|0.01|Hz|Typical values very close to 5000|
+| `11014` |Grid-Frequency?|int16|0.01|Hz|power|Typical values very close to 5000|
 | `11023` |Load-Power|int16||W|power|
 | `11036` |Battery-SoC|int16||%|battery|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery|
