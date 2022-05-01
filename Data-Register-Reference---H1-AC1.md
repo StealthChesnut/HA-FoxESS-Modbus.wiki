@@ -14,7 +14,7 @@ If you know any further registers please submit them to be added!
 | `11006` |Battery-Voltage||0.1|V||
 | `11007` |Battery-Charge-Volts?|||||
 | `11008` |Battery-Charge-Watts?|||||
-| `11009` |Grid-Voltage?|||||
+| `11009` |RVolt|int16|0.01|V|power|Grid-Voltage? Matched in FoxCloud|
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
 | `11014` |RFreq|int16|0.01|Hz|power|Grid-Frequency? Matched in FoxCloud|
