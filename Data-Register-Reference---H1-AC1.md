@@ -21,7 +21,7 @@ If you know any further registers please submit them to be added!
 | `11023` |Load-Power|int16||W|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter? Register name may be misspelled? Matched in FoxCloud|
 | `11025` |AmbientTemperature|int16|0.1|°C||Ambient temperature, seems to read high - matched in FoxCloud|
-| `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud|
+| `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud - need to confirm|
 | `11035` |temp?|int16|0.1|°C||Temperature of something|
 | `11036` |Battery-SoC|int16||%|battery|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery|
