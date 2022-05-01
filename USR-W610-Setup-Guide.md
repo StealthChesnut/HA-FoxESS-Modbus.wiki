@@ -26,7 +26,7 @@ You can now unplug and install the USR next to your inverter
 
 
 
-Connect a wire to pin 3 and 4 of your com port on your inverter and make sure pin A goes to connection A on the USR RS485 port and B goes to port B on the USR
+Connect a wire to pin 3 and 4 of your com port on your inverter and make sure pin 4 A goes to connection A on the USR RS485 port and 3 goes to port B on the USR
 
 ![image](https://user-images.githubusercontent.com/6324545/166169714-dc1d7a3f-dda1-4698-ba3c-a2aa076bd1be.png)
 
