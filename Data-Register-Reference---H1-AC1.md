@@ -5,12 +5,12 @@ If you know any further registers please submit them to be added!
 
 | Address | Name | data_type | scale | unit | device class | Description | Validated with Foxess values |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| `11000` |PV1-Voltage|int16|0.1|V||Y|
-| `11001` |PV1-Current|int16|0.1|A||Y|
-| `11002` |PV1-Watts|int16||W||Y|
-| `11003` |PV2-Voltage|int16|0.1|V||Y|
-| `11004` |PV2-Current|int16|0.1|A||Y|
-| `11005` |PV2-Watts|int16||W||Y|
+| `11000` |PV1-Voltage|int16|0.1|V|||Y|
+| `11001` |PV1-Current|int16|0.1|A|||Y|
+| `11002` |PV1-Watts|int16||W|||Y|
+| `11003` |PV2-Voltage|int16|0.1|V|||Y|
+| `11004` |PV2-Current|int16|0.1|A|||Y|
+| `11005` |PV2-Watts|int16||W|||Y|
 | `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
 | `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|Y|
 | `11008` |Battery-Charge-Watts?|||||
