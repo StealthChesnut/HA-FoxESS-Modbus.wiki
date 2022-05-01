@@ -26,6 +26,7 @@ If you know any further registers please submit them to be added!
 | `11035` |temp?|int16|0.1|°C||Temperature of something|
 | `11036` |Battery-SoC|int16||%|battery|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery|
+| `11039 - 11040` |static data?|||||These don't seem to change|
 
 **Address Bank 10000**
 10000-10007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E
