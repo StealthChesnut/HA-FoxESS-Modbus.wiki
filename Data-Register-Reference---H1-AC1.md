@@ -1,0 +1,26 @@
+**Data Register Reference**
+Registers with a name ending in ? are guesses at what the data in the register is. These are inconclusive.
+If you know any further registers please submit them to be added!
+
+
+| Address | Name | data_type | scale | unit | device class | Description |
+| --- | --- | --- | --- | --- | --- | --- |
+| `11000` |PV1-Voltage|int16|0.1|V||
+| `11001` |PV1-Current|int16|0.1|A||
+| `11002` |PV1-Watts|int16||W||
+| `11003` |PV2-Voltage|int16|0.1|V||
+| `11004` |PV2-Current|int16|0.1|A||
+| `11005` |PV2-Watts|int16||W||
+| `11006` |Battery-Voltage||0.1|V||
+| `11007` |Battery-Charge-Volts?|||||
+| `11008` |Battery-Charge-Watts?|||||
+| `11009` |Grid-Voltage?|||||
+| `11011` |Inverter-Output?|||||
+| `11013` |Battery-Discharge?|||||
+| `11014` |Grid-Frequency?|||||
+| `11023` |Load-Power|int16||W|power|
+| `11036` |Battery-SoC|int16||%|battery|
+| `11038` |Battery-Temperature|int16|0.1|°C|battery|
+
+**Address Bank 10000**
+10000-10007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E
