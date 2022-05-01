@@ -3,8 +3,8 @@ Registers with a name ending in ? are guesses at what the data in the register i
 If you know any further registers please submit them to be added!
 
 
-| Address | Name | data_type | scale | unit | device class | Description |
-| --- | --- | --- | --- | --- | --- | --- |
+| Address | Name | data_type | scale | unit | device class | Description | Validated |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` |PV1-Voltage|int16|0.1|V||
 | `11001` |PV1-Current|int16|0.1|A||
 | `11002` |PV1-Watts|int16||W||
@@ -14,7 +14,7 @@ If you know any further registers please submit them to be added!
 | `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|
 | `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|
 | `11008` |Battery-Charge-Watts?|||||
-| `11009` |RVolt|int16|0.1|V|power|Main Grid Connection Voltage Matched in FoxCloud|
+| `11009` |RVolt|int16|0.1|V|power|Main Grid Connection Voltage Matched in FoxCloud|Y|
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
 | `11014` |RFreq|int16|0.01|Hz|power|Grid-Frequency? Matched in FoxCloud|
