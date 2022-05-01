@@ -11,8 +11,8 @@ If you know any further registers please submit them to be added!
 | `11003` |PV2-Voltage|int16|0.1|V||
 | `11004` |PV2-Current|int16|0.1|A||
 | `11005` |PV2-Watts|int16||W||
-| `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud||Y|
-| `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud||Y|
+| `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
+| `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|Y|
 | `11008` |Battery-Charge-Watts?|||||
 | `11009` |RVolt|int16|0.1|V|power|Incoming Main Grid Connection Voltage|Y|
 | `11011` |Inverter-Output?|||||
