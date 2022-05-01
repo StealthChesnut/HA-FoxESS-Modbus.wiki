@@ -24,8 +24,8 @@ If you know any further registers please submit them to be added!
 | `11026 - 11032` |static data?|||||These don't seem to change|
 | `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud|
 | `11035` |temp?|int16|0.1|°C||Temperature of something|
-| `11036` |Battery-SoC|int16||%|battery|Y|
-| `11038` |Battery-Temperature|int16|0.1|°C|battery|Y|
+| `11036` |Battery-SoC|int16||%|battery| |Y|
+| `11038` |Battery-Temperature|int16|0.1|°C|battery| |Y|
 | `11039 - 11040` |static data?|||||These don't seem to change|
 
 **Address Bank 10000**
