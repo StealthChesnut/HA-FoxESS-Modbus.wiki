@@ -19,6 +19,10 @@ Using your routers device list or local ip scanner, find the ip address of the U
 1. Under AP Interface Setting - change Security Mode from Disable to WOA2-PSK and set a Pass Phase in the box, this will secure the wifi for the device but allow you future direct access for future troubleshooting
 1. Under Application Settings Match These settings:
 
+![image](https://user-images.githubusercontent.com/6324545/166169789-88654417-bfc5-4ebe-941a-1e42d1929b44.png)
+![image](https://user-images.githubusercontent.com/6324545/166169799-a0d2a5ca-c76d-4202-8e29-6cdf782b2bc3.png)
+
+
 
 Change Socket B’s server IP to the IP Address of the USR Unit and port to 502 click apply for each selection of the settings.
 
