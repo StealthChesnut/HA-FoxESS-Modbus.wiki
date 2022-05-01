@@ -3,7 +3,7 @@ Registers with a name ending in ? are guesses at what the data in the register i
 If you know any further registers please submit them to be added!
 
 
-| Address | Name | data_type | scale | unit | device class | Description | Validated |
+| Address | Name | data_type | scale | unit | device class | Description | Validated with Foxess |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` |PV1-Voltage|int16|0.1|V||
 | `11001` |PV1-Current|int16|0.1|A||
@@ -11,13 +11,13 @@ If you know any further registers please submit them to be added!
 | `11003` |PV2-Voltage|int16|0.1|V||
 | `11004` |PV2-Current|int16|0.1|A||
 | `11005` |PV2-Watts|int16||W||
-| `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|
-| `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|
+| `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud||Y|
+| `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud||Y|
 | `11008` |Battery-Charge-Watts?|||||
-| `11009` |RVolt|int16|0.1|V|power|Main Grid Connection Voltage Matched in FoxCloud|Y|
+| `11009` |RVolt|int16|0.1|V|power|Incoming Main Grid Connection Voltage|Y|
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
-| `11014` |RFreq|int16|0.01|Hz|power|Grid-Frequency? Matched in FoxCloud|
+| `11014` |RFreq|int16|0.01|Hz|power|Incoming Main Grid Frequency|Y|
 | `11023` |Load-Power|int16||W|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter? Register name may be misspelled? Matched in FoxCloud|
 | `11025` |AmbientTemperature|int16|0.1|°C||Ambient temperature, seems to read high - matched in FoxCloud|
