@@ -17,7 +17,7 @@ If you know any further registers please submit them to be added!
 | `11009` |Grid-Voltage?|||||
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
-| `11014` |Grid-Frequency?|int16|0.01|Hz|power|Typical values very close to 5000|
+| `11014` |RFreq|int16|0.01|Hz|power|Grid-Frequency?|
 | `11023` |Load-Power|int16||W|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter? Register name may be misspelled? Matched in FoxCloud|
 | `11025` |AmbientTemperature|int16|0.1|°C||Ambient temperature, seems to read high - matched in FoxCloud|
