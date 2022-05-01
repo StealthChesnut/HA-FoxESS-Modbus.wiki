@@ -3,7 +3,7 @@ Registers with a name ending in ? are guesses at what the data in the register i
 If you know any further registers please submit them to be added!
 
 
-| Address | Name | data_type | scale | unit | device class | Description | Validated with Foxess |
+| Address | Name | data_type | scale | unit | device class | Description | Validated with Foxess values |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` |PV1-Voltage|int16|0.1|V||
 | `11001` |PV1-Current|int16|0.1|A||
