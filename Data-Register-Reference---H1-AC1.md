@@ -11,7 +11,7 @@ If you know any further registers please submit them to be added!
 | `11003` |PV2-Voltage|int16|0.1|V||
 | `11004` |PV2-Current|int16|0.1|A||
 | `11005` |PV2-Watts|int16||W||
-| `11006` |Battery-Voltage||0.1|V||
+| `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|
 | `11007` |Battery-Charge-Volts?|||||
 | `11008` |Battery-Charge-Watts?|||||
 | `11009` |RVolt|int16|0.01|V|power|Grid-Voltage? Matched in FoxCloud|
@@ -21,6 +21,7 @@ If you know any further registers please submit them to be added!
 | `11023` |Load-Power|int16||W|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter? Register name may be misspelled? Matched in FoxCloud|
 | `11025` |AmbientTemperature|int16|0.1|°C||Ambient temperature, seems to read high - matched in FoxCloud|
+| `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud|
 | `11035` |temp?|int16|0.1|°C||Temperature of something|
 | `11036` |Battery-SoC|int16||%|battery|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery|
