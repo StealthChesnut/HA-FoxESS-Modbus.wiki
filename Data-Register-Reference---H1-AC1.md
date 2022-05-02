@@ -23,7 +23,7 @@ If you know any further registers please submit them to be added!
 | `11025` |AmbientTemperature|int16|0.1|°C||Ambient temperature, seems to read high - matched in FoxCloud|Y|
 | `11026 - 11032` |static data?|||||These don't seem to change|
 | `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
-| `11035` |temp?|int16|0.1|°C||Temperature of something|
+| `11035` |temp?|int16|0.1|°C||Temperature of something, appears to be an offset as I see single digit positive and negative results|
 | `11036` |Battery-SoC|int16||%|battery| |Y|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery| |Y|
 | `11039 - 11040` |static data?|||||These don't seem to change|
