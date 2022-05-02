@@ -1,3 +1,7 @@
+
+![image](https://user-images.githubusercontent.com/6324545/166237992-79eb543b-99fb-4ee8-a565-d5c7033a66fa.png)
+
+
 1. Plug in the USR W610 into power wait 10-15 secs to boot
 1. Using a laptop or desktop with wifi access search for and connect to the device’s wifi name. Normally USR-XXXX
 1. Open a browser and navigate to 10.10.100.254 (normally printed on the back of the device)
