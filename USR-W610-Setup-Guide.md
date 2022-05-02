@@ -31,6 +31,7 @@ Change Socket B’s server IP to the IP Address of the USR Unit and port to 502 
 You can now unplug and install the USR next to your inverter
 
 
+## Connecting to your inverter
 
 Connect a wire to pin 3 and 4 of your com port on your inverter and make sure pin 4 A goes to connection A on the USR RS485 port and 3 goes to port B on the USR
 
