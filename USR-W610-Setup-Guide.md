@@ -19,7 +19,7 @@ Using your routers device list or local ip scanner, find the ip address of the U
 1. When prompted enter Admin/Admin as the username and password
 1. Under Mode Selection, change to STA Moda and under Data transfer Mode change to Modbus TCP ⇔ Modbus RTU
 1. Under **AP Interface Setting** - change Security Mode from Disable to WOA2-PSK and set a Pass Phase in the box, this will secure the wifi for the device but allow you future direct access for future troubleshooting
-1. Under **Application Settings** Match These settings:
+1. Under **Application Settings** Match These settings (Click Apply after each section and then click Application Settings for each row, no need to reboot until you've completed them all):
 
 ![image](https://user-images.githubusercontent.com/6324545/166169789-88654417-bfc5-4ebe-941a-1e42d1929b44.png)
 ![image](https://user-images.githubusercontent.com/6324545/166169799-a0d2a5ca-c76d-4202-8e29-6cdf782b2bc3.png)
