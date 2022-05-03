@@ -1,5 +1,5 @@
 
-![image](https://user-images.githubusercontent.com/6324545/166432076-71cd2998-5efd-443b-a107-51617fe0e8d2.png)
+![image](https://user-images.githubusercontent.com/6324545/166432149-8f7f7b08-77a7-4e5b-aee4-5620b82a3094.png)
 
 
 ## Preparing the USR
@@ -23,8 +23,7 @@ Using your routers device list or local ip scanner, find the ip address of the U
 1. Under **AP Interface Setting** - change Security Mode from Disable to WOA2-PSK and set a Pass Phase in the box, this will secure the wifi for the device but allow you future direct access for future troubleshooting
 1. Under **Application Settings** Match These settings (Click Apply after each section and then click Application Settings for each row, no need to reboot until you've completed them all):
 
-![image](https://user-images.githubusercontent.com/6324545/166169789-88654417-bfc5-4ebe-941a-1e42d1929b44.png)
-![image](https://user-images.githubusercontent.com/6324545/166169799-a0d2a5ca-c76d-4202-8e29-6cdf782b2bc3.png)
+![image](https://user-images.githubusercontent.com/6324545/166432192-97b64b6c-ac24-453b-8b10-8de9e3d0a2f2.png)
 
 
 
