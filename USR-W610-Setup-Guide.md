@@ -1,5 +1,6 @@
 
-![image](https://user-images.githubusercontent.com/6324545/166237992-79eb543b-99fb-4ee8-a565-d5c7033a66fa.png)
+![image](https://user-images.githubusercontent.com/6324545/166432032-a6e1e11d-21bc-45ae-869e-6b6f39e3c28e.png)
+
 
 ## Preparing the USR
 
