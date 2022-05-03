@@ -19,7 +19,7 @@ Using your routers device list or local ip scanner, find the ip address of the U
 
 1. Type in your USR’s IP address while connected to your normal wifi network
 1. When prompted enter Admin/Admin as the username and password
-1. Under Mode Selection, change to STA Moda and under Data transfer Mode change to Modbus TCP ⇔ Modbus RTU
+1. Under **Mode Selection**, change to STA Moda and under Data transfer Mode change to Modbus TCP ⇔ Modbus RTU
 1. Under **AP Interface Setting** - change Security Mode from Disable to WOA2-PSK and set a Pass Phase in the box, this will secure the wifi for the device but allow you future direct access for future troubleshooting
 1. Under **Application Settings** Match These settings (Click Apply after each section and then click Application Settings for each row, no need to reboot until you've completed them all):
 
