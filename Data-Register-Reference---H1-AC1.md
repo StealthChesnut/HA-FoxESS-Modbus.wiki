@@ -18,6 +18,7 @@ If you know any further registers please submit them to be added!
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
 | `11014` |RFreq|int16|0.01|Hz|power|Incoming Main Grid Frequency|Y|
+| `11021` |GridConsumptionPower|int16||W||Grid Consumption / Grid FeedIn|Y|
 | `11023` |Load-Power|int16||W|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter cooling fins - Matched in FoxCloud|Y|
 | `11025` |AmbientTemperature|int16|0.1|°C||Inverter CPU Temp - matched in FoxCloud|Y|
