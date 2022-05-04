@@ -7,13 +7,13 @@ If you know any further registers please submit them to be added!
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` |PV1-Voltage|int16|0.1|V|||Y|
 | `11001` |PV1-Current|int16|0.1|A|||Y|
-| `11002` |PV1-Watts|int16||kW|||Y|
+| `11002` |PV1-Power|int16||kW|||Y|
 | `11003` |PV2-Voltage|int16|0.1|V|||Y|
 | `11004` |PV2-Current|int16|0.1|A|||Y|
-| `11005` |PV2-Watts|int16||kW|||Y|
+| `11005` |PV2-Power|int16||kW|||Y|
 | `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
 | `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|Y|
-| `11008` |Battery-Charge-Watts?|||||
+| `11008` |Battery-Discharge-Power|int16|0.001|kW|Power|+/- values as the battery charges or discharges|Y|
 | `11009` |RVolt|int16|0.1|V|power|Incoming Main Grid Connection Voltage|Y|
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
@@ -24,7 +24,7 @@ If you know any further registers please submit them to be added!
 | `11025` |AmbientTemperature|int16|0.1|°C||Inverter CPU Temp - matched in FoxCloud|Y|
 | `11026 - 11032` |static data?|||||These don't seem to change|
 | `11034` |BatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
-| `11035` |temp?|int16|0.1|°C||Temperature of something, appears to be an offset as I see single digit positive and negative results|
+| `11035` |Temp|int16|0.1|°C||Temperature of something, appears to be an offset as I see single digit positive and negative results|
 | `11036` |Battery-SoC|int16||%|battery| |Y|
 | `11038` |Battery-Temperature|int16|0.1|°C|battery| |Y|
 | `11039 - 11040` |static data?|||||These don't seem to change|
