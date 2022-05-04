@@ -7,10 +7,10 @@ If you know any further registers please submit them to be added!
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` |PV1-Voltage|int16|0.1|V|||Y|
 | `11001` |PV1-Current|int16|0.1|A|||Y|
-| `11002` |PV1-Watts|int16||W|||Y|
+| `11002` |PV1-Watts|int16||kW|||Y|
 | `11003` |PV2-Voltage|int16|0.1|V|||Y|
 | `11004` |PV2-Current|int16|0.1|A|||Y|
-| `11005` |PV2-Watts|int16||W|||Y|
+| `11005` |PV2-Watts|int16||kW|||Y|
 | `11006` |InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
 | `11007` |InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|Y|
 | `11008` |Battery-Charge-Watts?|||||
@@ -18,8 +18,8 @@ If you know any further registers please submit them to be added!
 | `11011` |Inverter-Output?|||||
 | `11013` |Battery-Discharge?|||||
 | `11014` |RFreq|int16|0.01|Hz|power|Incoming Main Grid Frequency|Y|
-| `11021` |GridConsumptionPower|int16||W|power|Grid Consumption / Grid FeedIn|Y|
-| `11023` |Load-Power|int16||W|power|
+| `11021` |Grid_CT|int16||kW|power|Grid Consumption / Grid FeedIn|Y|
+| `11023` |Load-Power|int16||kW|power|
 | `11024` |InvTemperation|int16|0.1|°C||Temperature of Inverter cooling fins - Matched in FoxCloud|Y|
 | `11025` |AmbientTemperature|int16|0.1|°C||Inverter CPU Temp - matched in FoxCloud|Y|
 | `11026 - 11032` |static data?|||||These don't seem to change|
