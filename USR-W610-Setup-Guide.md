@@ -38,3 +38,7 @@ Connect a wire to pin 3 and 4 of your com port on your inverter and make sure pi
 
 ![image](https://user-images.githubusercontent.com/6324545/166169714-dc1d7a3f-dda1-4698-ba3c-a2aa076bd1be.png)
 
+## Troubleshooting USR
+
+- Use an [IP scanner](https://www.advanced-ip-scanner.com/) to local your USR on the network
+- Download annd install [modpoll](https://www.modbusdriver.com/modpoll.html#:~:text=modpoll%20is%20a%20command%20line,Linux%20PCs) to confirm your device and slave is working by running `c:\path-to-modpoll\modpoll.exe -m tcp -p 502 -a 247 -t 3 -0 -1 -c 16 -r 11000 192.x.x.x.x`
