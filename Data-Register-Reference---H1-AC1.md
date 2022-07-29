@@ -18,8 +18,8 @@ If you know any further registers please submit them to be added!
 | `11011` ||Inverter-Output?|||||
 | `11013` ||Battery-Discharge?|||||
 | `11014` | `31009` |RFreq|int16|0.01|Hz|power|Incoming Main Grid Frequency|Y|
-| `11021` ||Grid_CT|int16||kW|power|Grid Consumption / Grid FeedIn|Y|
-| `11022` ||CT2|int16||kW|power|second solar inverter|Y|
+| `11021` ||CT1 / Grid_CT|int16||kW|power|Normally Grid Consumption / Grid FeedIn|Y|
+| `11022` ||CT2|int16||kW|power|e.g. second solar inverter|Y|
 | `11023` | `31016` |Load-Power|int16||kW|power|
 | `11024` ||InvTemperation|int16|0.1|°C||Temperature of Inverter cooling fins - Matched in FoxCloud|Y|
 | `11025` ||AmbientTemperature|int16|0.1|°C||Inverter CPU Temp - matched in FoxCloud|Y|
