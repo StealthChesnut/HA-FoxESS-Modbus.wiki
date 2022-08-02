@@ -5,11 +5,11 @@ If you know any further registers please submit them to be added!
 
 | RS485 | LAN | Name | data_type | scale | unit | device class | Description | Validated with Foxess values |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| `11000` ||PV1-Voltage|int16|0.1|V|||Y|
-| `11001` ||PV1-Current|int16|0.1|A|||Y|
+| `11000` | `31000` |PV1-Voltage|int16|0.1|V|||Y|
+| `11001` | `31001` |PV1-Current|int16|0.1|A|||Y|
 | `11002` | `31002` |PV1-Power|int16||kW|||Y|
-| `11003` ||PV2-Voltage|int16|0.1|V|||Y|
-| `11004` ||PV2-Current|int16|0.1|A|||Y|
+| `11003` | `31003` |PV2-Voltage|int16|0.1|V|||Y|
+| `11004` | `31004` |PV2-Current|int16|0.1|A|||Y|
 | `11005` | `31005` |PV2-Power|int16||kW|||Y|
 | `11006` ||InvBatVolt|int16|0.1|V|battery|Matched in FoxCloud|Y|
 | `11007` ||InvBatPower|int16|0.01|kW|battery|Matched in FoxCloud|Y|
@@ -30,5 +30,12 @@ If you know any further registers please submit them to be added!
 | `11038` ||Battery-Temperature|int16|0.1|°C|battery| |Y|
 | `11039 - 11040` ||static data?|||||These don't seem to change|
 
-**Address Bank 10000 (RS485) and 30000 (LAN)**
-10000-10007 / 30000-30007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E
+**Address Bank 10000 (RS485) and 30000 (LAN)**  
+10000-10007 / 30000-30007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E  
+30008-30015 - all set to 32
+
+
+**Address Bank 44000 (LAN)**  
+44000 - 44095 - Various 16bit int data, appears to be static  
+
+
