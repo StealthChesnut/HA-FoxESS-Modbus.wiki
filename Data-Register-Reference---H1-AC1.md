@@ -30,5 +30,5 @@ If you know any further registers please submit them to be added!
 | `11038` ||Battery-Temperature|int16|0.1|°C|battery| |Y|
 | `11039 - 11040` ||static data?|||||These don't seem to change|
 
-**Address Bank 10000**
-10000-10007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E
+**Address Bank 10000 (RS485) and 30000 (LAN)**
+10000-10007 / 30000-30007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E
