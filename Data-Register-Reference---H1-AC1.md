@@ -1,8 +1,9 @@
 **Data Register Reference**
 Registers with a name ending in ? are guesses at what the data in the register is. These are inconclusive.
-If you know any further registers please submit them to be added!
-
-
+If you know any further registers please submit them to be added!  
+  
+Address locations are in different orders for RS485 and LAN connections.  
+  
 | RS485 | LAN | Name | data_type | scale | unit | device class | Description | Validated with Foxess values |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | `11000` | `31000` |PV1-Voltage|int16|0.1|V|||Y|
