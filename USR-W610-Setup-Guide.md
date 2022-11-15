@@ -32,11 +32,19 @@ Change Socket B’s server IP to the IP Address of the USR Unit and port to 502 
 You can now unplug and install the USR next to your inverter
 
 
-## Connecting to your inverter
+## Connecting to your inverter H1 or AC1
 
 Connect a wire to pin 3 and 4 of your com port on your inverter and make sure pin 4 A goes to connection A on the USR RS485 port and 3 goes to port B on the USR
 
 ![image](https://user-images.githubusercontent.com/6324545/166169714-dc1d7a3f-dda1-4698-ba3c-a2aa076bd1be.png)
+
+## Connecting to your inverter H3 or AC3
+
+Connect a wire to pin 1 and 2 of your com port on your inverter and make sure pin 1 A goes to connection A on the USR RS485 port and 2 goes to port B on the USR
+
+![image](https://user-images.githubusercontent.com/6324545/201890536-05519154-f4d1-476e-8d21-ce2701bfb6e5.png)
+
+
 
 ## Troubleshooting USR
 
