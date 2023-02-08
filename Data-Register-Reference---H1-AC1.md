@@ -40,8 +40,20 @@ Address locations are in different orders for RS485 and LAN connections.
 10000-10007 / 30000-30007 - Model name in hex - 72,49,45,53,46,48,45,69 - H1-5.0-E  
 30008-30015 - all set to 32
 
+| RS485 | LAN | Name | data_type | scale | unit | device class | Description | Validated with Foxess values |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| `41001` | `` |Time Period 1 Enabled|?|?|||Battery Charging Period 1 Enabled|Y|
+| `41002` | `` |Time Period 1 Start|?|?|||Battery Charging Period 1 Start Time|Y|
+| `41003` | `` |Time Period 1 End|?|?|||Battery Charging Period 1 End Time|Y|
+| `41004` | `` |Time Period 2 Enabled|?|?|||Battery Charging Period 2 Enabled|Y|
+| `41005` | `` |Time Period 2 Start|?|?|||Battery Charging Period 2 Start Time|Y|
+| `41006` | `` |Time Period 2 End|?|?|||Battery Charging Period 2 End Time|Y|
+| `41009` | `` |Min SoC|int8?||%|battery|Battery Minimum State of Charge|Y|
+| `41011` | `` |Min SoC (OnGrid)|int8?||%|battery|Battery Minimum State of Charge (On Grid)|Y|
 
-**Address Bank 44000 (LAN)**  
+
+**Address Bank 44000 (RS485)**  
 44000 - 44095 - Various 16bit int data, appears to be static  
+
 
 
