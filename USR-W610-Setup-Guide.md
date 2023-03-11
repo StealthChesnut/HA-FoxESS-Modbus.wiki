@@ -50,3 +50,21 @@ Connect a wire to pin 1 and 2 of your com port on your inverter and make sure pi
 
 - Use an [IP scanner](https://www.advanced-ip-scanner.com/) to locate your USR on the network
 - Download annd install [modpoll](https://www.modbusdriver.com/modpoll.html#:~:text=modpoll%20is%20a%20command%20line,Linux%20PCs) to confirm your device and slave is working by running `c:\path-to-modpoll\modpoll.exe -m tcp -p 502 -a 247 -t 3 -0 -1 -c 16 -r 11000 192.x.x.x.x`
+
+## Setting up to use Ethernet (Thanks [canton7](https://github.com/StealthChesnut/HA-FoxESS-Modbus/issues/106)!)
+
+* Plug in the USR W610 into power without an ethernet cable attached wait 10-15 secs to boot
+* Using a laptop or desktop with wifi access search for and connect to the device’s wifi name. Normally USR-XXXX
+* Open a browser and navigate to 10.10.100.254 (normally printed on the back of the device)
+* Enter Admin / Admin for the username and Password
+* Click english top right to change to english
+* Under Ethernet Setting - Set the Ethernet work mode to WAN port, Apply
+* Under Mode Selection - Set AP Mode, Data Transfer Mode to Modbus TCP<=>Modbus RTU, Apply
+* Under STA Interface Setting - Set AP+STA to Off, Apply
+* Under Device Management - Click Restart, and connect an ethernet cable
+* Using your router's device list or local ip scanner, find the ip address of the USR now on your local network.
+
+* Type in your USR’s IP address while connected to your normal network
+* When prompted enter Admin/Admin as the username and password
+* Under AP Interface Setting - change Security Mode from Disable to WPA2-PSK and set a Pass Phase in the box, this will secure the wifi for the device but allow you future direct access for future troubleshooting
+* Under Application Settings Match These settings (Click Apply after each section and then click Application Settings for each, no need to reboot until you've completed them all)
